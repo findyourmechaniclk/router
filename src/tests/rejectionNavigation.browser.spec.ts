@@ -311,6 +311,8 @@ test('rejection before-enter hooks are awaited and can select another rejection'
   await navigation
 
   expect(router.route.name).toBe('Locked')
+
   assert(router.route.kind === 'rejection')
+
   expect(router.route.source?.name).toBe('home')
 })
